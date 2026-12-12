@@ -11,6 +11,7 @@ BuildRequires:	intltool
 BuildRequires:	glib-gettextize
 BuildRequires:	python
 BuildRequires:	pkgconfig(bash-completion)
+BuildRequires:	make
 Requires:	python-dbus
 Requires:	cdemu-daemon >= %{version}
 BuildArch:	noarch
